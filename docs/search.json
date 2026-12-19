@@ -4,7 +4,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "30MapChallengeCOllection\n\n\n\nGIS\n\n\n\nThis article documents my entry for 30DayMapChellenge sponspored by mapbox\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRip-current Rescue Model\n\n\n\nModelling\n\n\n\nAn interactive dashboard for modelling a rescue in Rip-current related drowning and lost incidents using Agent Based Modelling\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nLondon’s Tube Resilience\n\n\n\nData Science\n\n\n\nScenario investigating the resilience of the London Underground during morning peak hours (07:00–10:00 AM)\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nSupermarket Location Selection\n\n\n\nLocation Intelligence\n\n\n\nApplied a spatial interaction model using human population data to determine the optimal location for a new supermarket\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvaluating Road Intersection Upgrade\n\n\n\nLocation intelligence\n\n\n\nEvaluating a proposed intersection upgrade locations in The City of CHarlotte, North Carolina using R Studio\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nForest Loss and Biodiversity Mapping\n\n\n\nGoogle Earth Engine\n\n\n\nThis article presents my CASA UCL dissertation, which uses Google Earth Engine and open-source data to support Indonesia’s commitment to reversing biodiversity loss under…\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthcare Service Area\n\n\n\nLocation Intelligence\n\n\n\nA Network Analysis model to visualize travel time to healthcare facilities in Archipelagic Regions\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic Geodatabase with ArcGIS Pro & ArcGIS Enterprise\n\n\n\nGIS\n\n\n\nProducing geospatial datasets—like road networks and land use using ArcGIS Pro and Enterprise for collaborative work\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nObesity Prevalence Prediction\n\n\n\nMachine Learning\n\n\n\nThis study employed a machine learning model to predict obesity prevalence in pre-teen children using early life stressors variables\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\nNo matching items"
+    "text": "30MapChallengeCOllection\n\n\n\nGIS\n\n\n\nThis article documents my entry for 30DayMapChellenge sponspored by mapbox\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n30MapChallengeCOllection\n\n\n\nGIS\n\n\n\nThis article documents my entry for 30DayMapChellenge sponspored by mapbox\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRip-current Rescue Model\n\n\n\nModelling\n\n\n\nAn interactive dashboard for modelling a rescue in Rip-current related drowning and lost incidents using Agent Based Modelling\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nLondon’s Tube Resilience\n\n\n\nData Science\n\n\n\nScenario investigating the resilience of the London Underground during morning peak hours (07:00–10:00 AM)\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nSupermarket Location Selection\n\n\n\nLocation Intelligence\n\n\n\nApplied a spatial interaction model using human population data to determine the optimal location for a new supermarket\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvaluating Road Intersection Upgrade\n\n\n\nLocation intelligence\n\n\n\nEvaluating a proposed intersection upgrade locations in The City of CHarlotte, North Carolina using R Studio\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nForest Loss and Biodiversity Mapping\n\n\n\nGoogle Earth Engine\n\n\n\nThis article presents my CASA UCL dissertation, which uses Google Earth Engine and open-source data to support Indonesia’s commitment to reversing biodiversity loss under…\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthcare Service Area\n\n\n\nLocation Intelligence\n\n\n\nA Network Analysis model to visualize travel time to healthcare facilities in Archipelagic Regions\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nBasic Geodatabase with ArcGIS Pro & ArcGIS Enterprise\n\n\n\nGIS\n\n\n\nProducing geospatial datasets—like road networks and land use using ArcGIS Pro and Enterprise for collaborative work\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nObesity Prevalence Prediction\n\n\n\nMachine Learning\n\n\n\nThis study employed a machine learning model to predict obesity prevalence in pre-teen children using early life stressors variables\n\n\n\nFeb 10, 2025\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/project8.html",
@@ -133,6 +133,27 @@
     "text": "Demo Video\n\n\nYour browser does not support the video tag."
   },
   {
+    "objectID": "projects/project1.html",
+    "href": "projects/project1.html",
+    "title": "30MapChallengeCOllection",
+    "section": "",
+    "text": "November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on environmental, urban, and other topics that I find interesting. Hopefully, I can learn new methods in doing analysis and map making visualisation through this. All projects were published on my linkedin page."
+  },
+  {
+    "objectID": "projects/project1.html#context",
+    "href": "projects/project1.html#context",
+    "title": "30MapChallengeCOllection",
+    "section": "",
+    "text": "November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on environmental, urban, and other topics that I find interesting. Hopefully, I can learn new methods in doing analysis and map making visualisation through this. All projects were published on my linkedin page."
+  },
+  {
+    "objectID": "projects/project1.html#map-gallery",
+    "href": "projects/project1.html#map-gallery",
+    "title": "30MapChallengeCOllection",
+    "section": "Map Gallery",
+    "text": "Map Gallery\nDay 1 - points\n\nDay 2 - Lines\n\nDay 3 - Polygon\n\nDay 4 - Clusters\n\nDay 5: Sight\n\nDay 6: Vintage\n\nDay 7: 10-minute Map\n\nDay 8: Utopia\n\nDay 9 & 10 : Urban-Rural & Prompting Only\n\nDay 11\nDay 12\nDay 13\nDay 14\nDay 15"
+  },
+  {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "About Me",
@@ -140,25 +161,25 @@
     "text": "Education"
   },
   {
-    "objectID": "projects/project1.html",
-    "href": "projects/project1.html",
+    "objectID": "projects/project10.html",
+    "href": "projects/project10.html",
     "title": "30MapChallengeCOllection",
     "section": "",
-    "text": "November 2026 is my first attempt to join #30DayMapChallenge sponsored by Mapbox. All projects are published on my linkedin page. I aim to deepern my skillset on Geospatial Data Science methods, while also focusing on open source dataset and methodology."
+    "text": "November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on environmental, urban, and other topics that I find interesting. Hopefully, I can learn new methods whilde doing the challenge. All projects were published on my linkedin page."
   },
   {
-    "objectID": "projects/project1.html#context",
-    "href": "projects/project1.html#context",
+    "objectID": "projects/project10.html#context",
+    "href": "projects/project10.html#context",
     "title": "30MapChallengeCOllection",
     "section": "",
-    "text": "November 2026 is my first attempt to join #30DayMapChallenge sponsored by Mapbox. All projects are published on my linkedin page. I aim to deepern my skillset on Geospatial Data Science methods, while also focusing on open source dataset and methodology."
+    "text": "November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on environmental, urban, and other topics that I find interesting. Hopefully, I can learn new methods whilde doing the challenge. All projects were published on my linkedin page."
   },
   {
-    "objectID": "projects/project1.html#map-gallery",
-    "href": "projects/project1.html#map-gallery",
+    "objectID": "projects/project10.html#map-gallery",
+    "href": "projects/project10.html#map-gallery",
     "title": "30MapChallengeCOllection",
     "section": "Map Gallery",
-    "text": "Map Gallery\nDay 1 - points\n\nDay 2 - Lines\n\nDay 3 - Polygon\n\nDay 4 - Clusters\n\nDay 5: Sight\n\nDay 6: Vintage\n\nDay 7: 10-minute Map\n\nDay 8: Utopia\n\nDay 9 & 10 : Urban-Rural & Prompting Only"
+    "text": "Map Gallery\n\n\nDay 1 - points\n\n\n\nDay 2 - lines\n\n\n\nDay 3 - polygon\n\n\n\nDay 4 - clusters\n\n\n\nDay 5 - senses: sight\n\n\n\nDay 6 - vintage\n\n\n\nDay 7 - 10 minute map\n\n\n\nDay 8 - utopia\n\n\n\nDay 9 & 10 - urban-rural & prompting only\n\n\n\nDay 11 - sound\n\n\n\nDay 12- power\n\n\n\nDay 13 - interactions\n\n\n\nDay 16 - collaborative map\n\n\n\nDay 17 - Light and dark\n\n\n\nDay 18 - NULL\n\n\n\nDay 20 - hexagon\n\n\n\nDay 21 - open street map\n\n\n\nDay 10 - prompting only"
   },
   {
     "objectID": "projects/project3.html",

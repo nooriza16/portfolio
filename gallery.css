@@ -1,0 +1,26 @@
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.map-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.map-card p { margin: 0 0 0.5rem; }
+.map-card figure { margin: 0; }
+
+.map-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f4f4f4;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .map-grid { grid-template-columns: 1fr; }
+}
