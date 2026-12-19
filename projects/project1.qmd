@@ -2,13 +2,14 @@
 title: "30MapChallengeCOllection"
 date: 2026-11-01
 image: images/project1-thumbnail.jpg
-description: "This article documents my entry for 30DayMapChellenge sponspored by mapbox"
+description: "My entry for 2026's #30DayMapChellenge"
 categories: [GIS]
+css : gallery.css
 ---
 
 ## Context
 
-November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on environmental, urban, and other topics that I find interesting. Hopefully, I can learn new methods in doing analysis and map making visualisation through this. All projects were published on my linkedin page.
+November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on various topics such as environmental, urban, biodiversity, places; topics I find interesting. Hopefully, I can learn new methods while doing the challenge. Here we go, all details are on my linkedin page.
 
 ## Map Gallery
 
