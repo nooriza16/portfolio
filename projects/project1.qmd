@@ -9,9 +9,7 @@ categories: [GIS]
 css : gallery.css
 ---
 
-November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on various topics I found dearly interesting such as network, forest, biodiversity, disaster; Hopefully, I can learn new methods while doing the challenge. Here's the entries. All details are available on my linkedin page.
-
-## Map Gallery
+This year is my first attempt to join #30DayMapChallenge, after being a silent observer on Linkedin for years. I try to made map on various topics I found dearly interesting such as network, forest, biodiversity, disaster; Hopefully, I can apply what I learn in 2026 and learn new methods while doing the challenge. Here's the entries. All details are available on my linkedin page.
 
 ::::::::::::::::::::::: map-grid
 ::: map-card
@@ -117,20 +115,21 @@ November 2026 is my first attempt to join #30DayMapChallenge. I try to made map 
 :::
 
 ::: map-card
-[Day 24](https://lnkd.in/p/g5n4D4Hn) - interactions
+[Day 24](https://lnkd.in/p/g5n4D4Hn) - network
 
 ![](images/Day24.jpeg)
 :::
 
-:::: map-card
+::: map-card
 [Day 26](https://lnkd.in/p/gV3NyWK6) - water
 
 ![](images/Day26.jpeg)
+:::
 
 ::: map-card
 [Day 30](https://lnkd.in/p/grWmCimA) - pen and paper
 
 ![](images/Day30.jpg)
 :::
-::::
+
 :::::::::::::::::::::::
