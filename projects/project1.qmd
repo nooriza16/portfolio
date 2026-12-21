@@ -127,7 +127,7 @@ November 2026 is my first attempt to join #30DayMapChallenge. I try to made map 
 
 ![](images/Day26.jpeg)
 
-::: map-grid
+::: map-card
 [Day 30](https://lnkd.in/p/grWmCimA) - pen and paper
 
 ![](images/Day30.jpg)
