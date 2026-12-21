@@ -3,58 +3,134 @@ title: "30MapChallengeCOllection"
 date: 2026-11-01
 image: images/project1-thumbnail.jpg
 description: "My entry for 2026's #30DayMapChellenge"
+toc: false
+page-layout: full
 categories: [GIS]
 css : gallery.css
 ---
 
-## Context
-
-November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on various topics such as environmental, urban, biodiversity, places; topics I find interesting. Hopefully, I can learn new methods while doing the challenge. Here we go, all details are on my linkedin page.
+November 2026 is my first attempt to join #30DayMapChallenge. I try to made map on various topics I found dearly interesting such as network, forest, biodiversity, disaster; Hopefully, I can learn new methods while doing the challenge. Here's the entries. All details are available on my linkedin page.
 
 ## Map Gallery
 
+::::::::::::::::::::::: map-grid
+::: map-card
 [Day 1](https://lnkd.in/p/gmss4ybH) - points
 
-![](images/clipboard-17350479.gif){width="374"}
+![](images/Day1.gif)
+:::
 
-[Day 2](https://lnkd.in/p/gm3cF9W8) - Lines
+::: map-card
+[Day 2](https://lnkd.in/p/gm3cF9W8) - lines
 
-![](images/clipboard-174731782.jpeg){width="426"}
+![](images/Day2.jpeg)
+:::
 
-[Day 3](https://lnkd.in/p/gGm7Utns) - Polygon
+::: map-card
+[Day 3](https://lnkd.in/p/gGm7Utns) - polygon
 
-![](images/Day3.jpg){width="430"}
+![](images/Day3.jpg)
+:::
 
-[Day 4](https://lnkd.in/p/gWcYxwqb) - Clusters
+::: map-card
+[Day 4](https://lnkd.in/p/gWcYxwqb) - clusters
 
-![](images/Day4.jpg){width="436"}
+![](images/Day4.jpg)
+:::
 
-[Day 5](https://lnkd.in/p/gNvkxvyx): Sight
+::: map-card
+[Day 5](https://lnkd.in/p/gNvkxvyx) - senses: sight
 
-![](images/Day5.jpg){width="442"}
+![](images/Day5.jpg)
+:::
 
-[Day 6](https://lnkd.in/p/gx7SEJNN): Vintage
+::: map-card
+[Day 6](https://lnkd.in/p/gx7SEJNN) - vintage
 
-![](images/Day%206.jpg){width="443"}
+![](images/Day 6.jpg)
+:::
 
-[Day 7](https://lnkd.in/p/gvNBPttq): 10-minute Map
+::: map-card
+[Day 7](https://lnkd.in/p/gvNBPttq) - 10 minute map
 
-![](images/Day7.jpg){width="445"}
+![](images/Day7.jpg)
+:::
 
-[Day 8](https://lnkd.in/p/gWQjhGZw): Utopia
+::: map-card
+[Day 8](https://lnkd.in/p/gWQjhGZw) - utopia
 
-![](images/bus_utopia.gif){width="448"}
+![](images/Day8.gif)
+:::
 
-[Day 9 & 10](https://lnkd.in/p/gdmNM3hz) : Urban-Rural & Prompting Only
+::: map-card
+[Day 9&10](https://lnkd.in/p/gdmNM3hz) - urban-rural & prompting only
 
-![](images/Urban%20&%20Rural%20in%20Java%20Since%201980%20(1).jpg){width="448"}
+![](images/Day910.jpg)
+:::
 
-Day 11
+::: map-card
+[Day 11](https://lnkd.in/p/gCW8xiHn) - sound
 
-Day 12
+![](images/Day11.jpg)
+:::
 
-Day 13
+::: map-card
+[Day 12](https://lnkd.in/p/gf8NzpCa) - power
 
-Day 14
+![](images/Day12.jpg)
+:::
 
-Day 15
+::: map-card
+[Day 13](https://lnkd.in/p/gx62KPRp) - interactions
+
+![](images/Day13.jpg)
+:::
+
+::: map-card
+[Day 16](https://lnkd.in/p/gQV2HkWs) - collaborative map
+
+![](images/Day16.jpg)
+:::
+
+::: map-card
+[Day 17](https://lnkd.in/p/gztwf8gX) - light & dark
+
+![](images/Day17.gif)
+:::
+
+::: map-card
+[Day 18](https://lnkd.in/p/gxwySQzP) - null
+
+![](images/Day18.jpg)
+:::
+
+::: map-card
+[Day 20](https://lnkd.in/p/gprw7A-G) - hexagons
+
+![](images/Day20.jpg)
+:::
+
+::: map-card
+[Day 21](https://lnkd.in/p/gEFX5aMh) - openstreetmap
+
+![](images/Day21.jpg)
+:::
+
+::: map-card
+[Day 24](https://lnkd.in/p/g5n4D4Hn) - interactions
+
+![](images/Day24.jpeg)
+:::
+
+:::: map-card
+[Day 26](https://lnkd.in/p/gV3NyWK6) - water
+
+![](images/Day26.jpeg)
+
+::: map-grid
+[Day 30](https://lnkd.in/p/grWmCimA) - pen and paper
+
+![](images/Day30.jpg)
+:::
+::::
+:::::::::::::::::::::::
